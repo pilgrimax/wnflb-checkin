@@ -3,7 +3,8 @@ name: 福利吧自动签到
 on:
   schedule:
     # 北京时间 1:00 与 22:00（对应 UTC 17:00 / 14:00）
-    - cron: "0 7,10,14 * * *"
+    - cron: "5 1,12,22 * * *"
+      timezone: 'Asia/Shanghai'
   workflow_dispatch: {}
 
 permissions:
